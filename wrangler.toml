@@ -12,7 +12,7 @@ compatibility_flags = ["nodejs_compat"]
 binding = "DB"
 database_name = "ecommerce-db"
 
-database_id = "36cfb7db-08dd-4ee8-b427-c99b79a5b2ab"
+database_id = "7835c2d3-7fef-46a0-8c6b-387cdc564d49"
 
 [[vectorize]]
 binding = "VECTORIZE"
