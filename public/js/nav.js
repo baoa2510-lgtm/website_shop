@@ -22,7 +22,7 @@ function renderNav() {
     <header class="sticky top-0 z-40 border-b border-ink-100 bg-white/90 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <a href="/index.html" class="flex items-baseline gap-1 font-display text-xl font-bold text-ink-900">
-          Quang<span class="text-brand-600">Mạnh</span>
+          Baby<span class="text-brand-600">Gear</span>
         </a>
 
         <nav class="hidden min-w-0 items-center gap-4 lg:flex xl:gap-6">
